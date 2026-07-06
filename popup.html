@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phishing Detection Shield</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🛡️ Phishing Detection</h1>
+      <p>Protecting you from phishing attacks</p>
+    </div>
+
+    <div id="status" class="status loading">
+      <div class="spinner"></div>
+      <span>Analyzing current page...</span>
+    </div>
+
+    <div id="result" class="result" style="display: none;">
+      <div id="domain-info" class="domain-info"></div>
+      <div id="indicators" class="indicators"></div>
+    </div>
+
+    <div class="footer">
+      <a href="#" id="report-link">Report Phishing</a>
+      <a href="#" id="settings-link">Settings</a>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
